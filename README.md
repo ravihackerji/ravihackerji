@@ -1,45 +1,80 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Ravinder Verma | B.Tech IT | Developer in the making" width="100%">
+  <img src="assets/profile-banner.svg" width="100%" alt="Ravinder Verma | B.Tech IT | Open to internships">
 </p>
 
-## 👋 About me
+<p align="center">
+  <b>Software Engineering · Backend Development · Data &amp; Cloud Security</b><br>
+  <a href="https://www.linkedin.com/in/intelligent7"><strong>LinkedIn</strong></a> &nbsp;•&nbsp;
+  <a href="https://github.com/ravihackerji?tab=repositories"><strong>Explore repositories</strong></a>
+</p>
+
+---
+
+## 01 / About me
 
 I'm Ravinder, a third-year **B.Tech Information Technology** student at **Guru Jambheshwar University of Science and Technology, Hisar** (Class of 2028).
 
-I'm building my software engineering fundamentals through C++ problem-solving, backend development, and practical projects. I enjoy exploring how APIs, data and security come together to solve real problems.
+I enjoy solving problems in C++ and exploring how backend systems, data and security work together. I'm building my foundations through practical learning projects, coding practice and hands-on labs.
 
-**Currently open to software engineering, backend and data-focused internships.**
+> **Open to software engineering, backend, and data-focused internships.**
 
-## 🧰 What I work with
+## 02 / Technical toolkit
 
-| Area | Tools & concepts |
-| :--- | :--- |
-| Problem solving | C++, data structures, algorithms, STL |
-| Backend & data | Python, FastAPI, REST APIs, JSON, Pandas, Plotly |
-| Web foundations | HTML, CSS, JavaScript, React project exposure |
-| Security & cloud | Linux, AWS fundamentals, security labs |
-| Developer workflow | Git, GitHub, basic SQL |
+<img src="assets/tech-toolkit.svg" width="100%" alt="C++ and STL, Python, FastAPI, Pandas and Plotly, Linux, AWS fundamentals, Git, SQL basics">
 
-## 📂 Featured projects
+**Also exploring:** HTML, CSS, JavaScript, React-based projects and secure software development.
 
-| Project | What it does |
-| :--- | :--- |
-| [**ResumeLoop**](https://github.com/ravihackerji/resume-loop) | College peer resume-review platform with structured feedback, private resume storage and a React/FastAPI/Supabase stack. |
-| [**Stock Data Intelligence Dashboard**](https://github.com/ravihackerji/stock-data-dashboard) | Learning project exploring a Python data pipeline, interactive financial charts and REST APIs. |
-| [**Striver A2Z DSA Tracker**](https://github.com/ravihackerji/striver-a2z-tracker) | Study dashboard with problem tracking, revision queues and progress visualization. |
-| [**Email Threat Analyzer Pro**](https://github.com/ravihackerji/email-threat-analyzer-pro) | Educational Python tool for rule-based phishing indicators, risk scoring and report generation. |
-| [**Cloud Security Journey**](https://github.com/ravihackerji/cloud-security-journey) | Practical notes and labs covering cloud security fundamentals. |
+## 03 / Project portfolio
 
-## 🎯 Current focus
+<table>
+<tr>
+<td width="50%" valign="top">
+  <strong>01 / FULL STACK</strong><br><br>
+  <a href="https://github.com/ravihackerji/resume-loop"><strong>ResumeLoop</strong></a><br><br>
+  College peer résumé-review platform with structured feedback and private resume storage.<br><br>
+  <code>React</code> <code>FastAPI</code> <code>Supabase</code>
+</td>
+<td width="50%" valign="top">
+  <strong>02 / DATA ENGINEERING</strong><br><br>
+  <a href="https://github.com/ravihackerji/stock-data-dashboard"><strong>Stock Data Intelligence Dashboard</strong></a><br><br>
+  Learning project exploring data pipelines, financial visualization and REST APIs.<br><br>
+  <code>Python</code> <code>Pandas</code> <code>Plotly</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <strong>03 / PRODUCTIVITY</strong><br><br>
+  <a href="https://github.com/ravihackerji/striver-a2z-tracker"><strong>Striver A2Z DSA Tracker</strong></a><br><br>
+  Study dashboard with problem tracking, revision queues and progress visualizations.<br><br>
+  <code>TypeScript</code> <code>React</code> <code>Firebase</code>
+</td>
+<td width="50%" valign="top">
+  <strong>04 / SECURITY</strong><br><br>
+  <a href="https://github.com/ravihackerji/email-threat-analyzer-pro"><strong>Email Threat Analyzer Pro</strong></a><br><br>
+  Educational tool for rule-based phishing indicators, scoring and structured reports.<br><br>
+  <code>Python</code> <code>Regex</code> <code>Security</code>
+</td>
+</tr>
+</table>
 
-- Practice C++ and DSA consistently, with a focus on reasoning, edge cases and complexity.
-- Strengthen Python backend development through APIs and database-backed applications.
-- Learn the fundamentals of secure software development.
+**More experiments:** [Cloud Security Journey](https://github.com/ravihackerji/cloud-security-journey) · [Linux Security Audit Toolkit](https://github.com/ravihackerji/linux-security-audit-toolkit)
 
-My projects are part of an ongoing learning journey, including guided and AI-assisted practice. I'm focused on understanding the implementation and getting better at solving problems independently.
+## 04 / Current mission
 
-## 🤝 Let's connect
+```text
+> C++ & DSA             [ ACTIVE ]
+> Python backend       [ LEARNING ]
+> Data & APIs           [ BUILDING ]
+> Cloud security        [ EXPLORING ]
+```
 
-[LinkedIn](https://www.linkedin.com/in/intelligent7) · [GitHub repositories](https://github.com/ravihackerji?tab=repositories)
+- Strengthen problem-solving, edge-case analysis and time/space complexity.
+- Practice backend development with APIs and database-backed apps.
+- Build practical, secure projects and improve their documentation.
 
-<p align="center"><sub>Learn consistently. Build useful things. Improve one step at a time.</sub></p>
+My portfolio includes guided and AI-assisted learning projects; my goal is to understand the code and become increasingly independent.
+
+---
+
+<p align="center"><b>Build useful things. Stay curious. Keep shipping.</b><br>
+<sub>RAVINDER VERMA &nbsp; / &nbsp; CLASS OF 2028</sub></p>
