@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Ravinder Verma | B.Tech IT | Open to internships">
+  <img src="assets/future-hero.svg" width="100%" alt="Ravinder Verma | B.Tech IT | Open to internships">
 </p>
 
 <p align="center">
